@@ -1,8 +1,0 @@
-{
-  "name": "copilot-auto-ticket-demo",
-  "version": "1.0.0",
-  "description": "Demo of GitHub Copilot coding agent automation",
-  "scripts": {
-    "test": "node --test"
-  }
-}
